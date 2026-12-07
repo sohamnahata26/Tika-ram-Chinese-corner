@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tika Ram Chinese Corner - Karol Bagh, New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="centralbox navbar">
+            <a href="#home" class="brand-link">
+                <span class="brand-title">Tika Ram Chinese Corner</span>
+                <span class="brand-tagline">Karol Bagh • New Delhi</span>
+            </a>
+
+            <div class="nav-actions">
+                <button type="button" id="open-plate-btn" class="plate-header-btn">Your Plate (<span id="header-plate-count">0</span>)</button>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav>
+                <ul id="nav-list" class="nav-list">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#bestsellers">Bestsellers</a></li>
+                    <li><a href="#menu">Full Menu</a></li>
+                    <li><a href="#about">About &amp; Reviews</a></li>
+                    <li><a href="#visit">Timings &amp; Location</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="centralbox hero-grid">
+                <div>
+                    <span class="eyebrow">High-Flame Wok • Karol Bagh Favourite</span>
+                    <h1>Authentic Delhi Desi-Chinese, Tossed Hot to Order.</h1>
+                    <p>
+                        Serving students, shoppers, and families in Karol Bagh with steaming momos, fiery red garlic chutney, smoky street-style chowmein, and crisp Manchurian.
+                    </p>
+                    <div class="btn-group">
+                        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                        <button type="button" id="hero-tray-btn" class="btn btn-gold">View Order Slip (₹0)</button>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Steamed Bamboo Basket Momos & Red Chutney SVG -->
+                    <svg class="hero-svg" viewBox="0 0 460 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Steamed bamboo basket of pleated Delhi momos with spicy red garlic chutney">
+                        <rect width="460" height="330" fill="#1d1815"/>
+                        <circle cx="230" cy="175" r="126" fill="#c88d46" stroke="#85521d" stroke-width="5"/>
+                        <circle cx="230" cy="175" r="110" fill="#4f3519"/>
+                        <circle cx="230" cy="175" r="102" fill="#6b9648"/>
+                        <ellipse cx="182" cy="126" rx="30" ry="23" fill="#fff8ee" stroke="#d4c0a3" stroke-width="2"/>
+                        <ellipse cx="278" cy="126" rx="30" ry="23" fill="#fff8ee" stroke="#d4c0a3" stroke-width="2"/>
+                        <ellipse cx="164" cy="186" rx="30" ry="23" fill="#fff8ee" stroke="#d4c0a3" stroke-width="2"/>
+                        <ellipse cx="296" cy="186" rx="30" ry="23" fill="#fff8ee" stroke="#d4c0a3" stroke-width="2"/>
+                        <ellipse cx="230" cy="232" rx="31" ry="23" fill="#fff8ee" stroke="#d4c0a3" stroke-width="2"/>
+                        <circle cx="230" cy="175" r="32" fill="#ffffff"/>
+                        <circle cx="230" cy="175" r="26" fill="#c8231b"/>
+                        <circle cx="222" cy="168" r="2.5" fill="#f59e0b"/>
+                        <circle cx="238" cy="180" r="2.5" fill="#f59e0b"/>
+                        <line x1="295" y1="295" x2="410" y2="195" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+                        <line x1="312" y1="305" x2="422" y2="208" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bestsellers Section -->
+        <section id="bestsellers" class="section-linen">
+            <div class="centralbox">
+                <div class="section-intro">
+                    <h2>Karol Bagh Bestsellers</h2>
+                    <p>Tap Half or Full on any signature plate to add it to your order slip.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card card-featured">
+                        <svg class="card-svg" viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tandoori Momos with mint and red chutney">
+                            <rect width="340" height="190" fill="#1d1815"/>
+                            <circle cx="65" cy="65" r="22" fill="#1f6e43" stroke="#ffffff" stroke-width="3"/>
+                            <circle cx="65" cy="125" r="22" fill="#c8231b" stroke="#ffffff" stroke-width="3"/>
+                            <ellipse cx="145" cy="68" rx="28" ry="19" fill="#d95b26"/>
+                            <ellipse cx="215" cy="68" rx="28" ry="19" fill="#e0652b"/>
+                            <ellipse cx="145" cy="124" rx="28" ry="19" fill="#d45320"/>
+                            <ellipse cx="215" cy="124" rx="28" ry="19" fill="#e0652b"/>
+                            <ellipse cx="278" cy="96" rx="26" ry="19" fill="#cf4e1b"/>
+                        </svg>
+                        <span class="badge badge-gold">#1 Crowd Favourite</span>
+                        <h3>Tandoori Veg Momos</h3>
+                        <p>Char-roasted in spiced curd marinade with chaat masala, cream, mint dip &amp; fiery red chutney.</p>
+                        <div class="portion-grid">
+                            <button type="button" class="portion-btn" data-name="Tandoori Veg Momos" data-size="Half (5 pcs)" data-price="70">Half • ₹70</button>
+                            <button type="button" class="portion-btn portion-btn-full" data-name="Tandoori Veg Momos" data-size="Full (10 pcs)" data-price="130">Full • ₹130</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <svg class="card-svg" viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wok-tossed Chilli Garlic Chowmein">
+                            <rect width="340" height="190" fill="#f6ead9"/>
+                            <path d="M75,85 C75,150 115,172 170,172 C225,172 265,150 265,85 Z" fill="#1d1815"/>
+                            <ellipse cx="170" cy="85" rx="95" ry="28" fill="#3d312a"/>
+                            <path d="M98,85 Q140,56 175,80 T242,82" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M108,94 Q150,68 185,90 T236,90" fill="none" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+                            <rect x="145" y="72" width="16" height="5" rx="2" fill="#1f6e43"/>
+                            <rect x="195" y="78" width="16" height="5" rx="2" fill="#c8231b"/>
+                        </svg>
+                        <span class="badge badge-veg">Wok Special</span>
+                        <h3>Tika Ram Special Chowmein</h3>
+                        <p>Street-style noodles tossed over roaring flames with shredded cabbage, capsicum, carrots &amp; soy.</p>
+                        <div class="portion-grid">
+                            <button type="button" class="portion-btn" data-name="Special Veg Chowmein" data-size="Half Plate" data-price="60">Half • ₹60</button>
+                            <button type="button" class="portion-btn portion-btn-full" data-name="Special Veg Chowmein" data-size="Full Plate" data-price="100">Full • ₹100</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <svg class="card-svg" viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chilli Chicken with diced capsicum">
+                            <rect width="340" height="190" fill="#fff9f2"/>
+                            <ellipse cx="170" cy="100" rx="125" ry="64" fill="#ffffff" stroke="#d9c3a9" stroke-width="3"/>
+                            <ellipse cx="170" cy="100" rx="100" ry="48" fill="#7c1d13"/>
+                            <circle cx="138" cy="88" r="16" fill="#c8231b"/>
+                            <circle cx="174" cy="84" r="17" fill="#c8231b"/>
+                            <circle cx="208" cy="92" r="16" fill="#c8231b"/>
+                            <circle cx="155" cy="112" r="17" fill="#b31b14"/>
+                            <circle cx="192" cy="112" r="16" fill="#b31b14"/>
+                            <polygon points="155,92 167,88 164,100" fill="#1f6e43"/>
+                            <polygon points="186,96 198,92 195,104" fill="#1f6e43"/>
+                        </svg>
+                        <span class="badge badge-nonveg">Spicy Favourite</span>
+                        <h3>Chilli Chicken Boneless</h3>
+                        <p>Crispy golden chicken chunks glazed in ginger, garlic, dark soy &amp; crunchy diced bell peppers.</p>
+                        <div class="portion-grid">
+                            <button type="button" class="portion-btn" data-name="Chilli Chicken Boneless" data-size="Half (6 pcs)" data-price="110">Half • ₹110</button>
+                            <button type="button" class="portion-btn portion-btn-full" data-name="Chilli Chicken Boneless" data-size="Full (12 pcs)" data-price="190">Full • ₹190</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Full Interactive Menu -->
+        <section id="menu" class="section-cream">
+            <div class="centralbox">
+                <div class="section-intro">
+                    <span class="eyebrow">Tap Any Price to Add to Plate</span>
+                    <h2>Full Interactive Menu</h2>
+                    <p>Filter by category or search below. Open your order slip anytime to review quantities and send on WhatsApp.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-category="all">All Dishes</button>
+                    <button type="button" class="filter-btn" data-category="momos">Momos &amp; Rolls</button>
+                    <button type="button" class="filter-btn" data-category="noodles">Noodles &amp; Fried Rice</button>
+                    <button type="button" class="filter-btn" data-category="starters">Manchurian &amp; Chilli</button>
+                </div>
+
+                <input type="text" id="dish-search" class="search-input" placeholder="Search momos, chowmein, paneer, chicken...">
+
+                <table class="menu-table" id="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Dish Name</th>
+                            <th>Type</th>
+                            <th>Half Plate</th>
+                            <th>Full Plate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-category="momos">
+                            <td><strong>Veg Steamed Momos</strong><br>Fresh cabbage, carrot, ginger &amp; garlic filling</td>
+                            <td><span class="badge badge-veg">Veg</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Steamed Momos" data-size="Half (5 pcs)" data-price="50">+ ₹50</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Steamed Momos" data-size="Full (10 pcs)" data-price="90">+ ₹90</button></td>
+                        </tr>
+                        <tr data-category="momos">
+                            <td><strong>Chicken Steamed Momos</strong><br>Juicy minced chicken with spring onions</td>
+                            <td><span class="badge badge-nonveg">Chicken</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chicken Steamed Momos" data-size="Half (5 pcs)" data-price="65">+ ₹65</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chicken Steamed Momos" data-size="Full (10 pcs)" data-price="120">+ ₹120</button></td>
+                        </tr>
+                        <tr data-category="momos">
+                            <td><strong>Tandoori Veg Momos</strong><br>Char-roasted with spiced curd marinade &amp; mint dip</td>
+                            <td><span class="badge badge-gold">Bestseller</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Tandoori Veg Momos" data-size="Half (5 pcs)" data-price="70">+ ₹70</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Tandoori Veg Momos" data-size="Full (10 pcs)" data-price="130">+ ₹130</button></td>
+                        </tr>
+                        <tr data-category="momos">
+                            <td><strong>Crispy Veg Spring Rolls</strong><br>Golden fried rolls stuffed with spiced noodles</td>
+                            <td><span class="badge badge-veg">Veg</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Crispy Veg Spring Rolls" data-size="Half (4 pcs)" data-price="60">+ ₹60</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Crispy Veg Spring Rolls" data-size="Full (8 pcs)" data-price="110">+ ₹110</button></td>
+                        </tr>
+                        <tr data-category="noodles">
+                            <td><strong>Tika Ram Special Veg Chowmein</strong><br>High-flame wok noodles with crisp vegetables</td>
+                            <td><span class="badge badge-gold">Wok Special</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Special Veg Chowmein" data-size="Half Plate" data-price="60">+ ₹60</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Special Veg Chowmein" data-size="Full Plate" data-price="100">+ ₹100</button></td>
+                        </tr>
+                        <tr data-category="noodles">
+                            <td><strong>Egg Chicken Chowmein</strong><br>Shredded chicken, scrambled egg &amp; garlic soy</td>
+                            <td><span class="badge badge-nonveg">Chicken</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Egg Chicken Chowmein" data-size="Half Plate" data-price="85">+ ₹85</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Egg Chicken Chowmein" data-size="Full Plate" data-price="150">+ ₹150</button></td>
+                        </tr>
+                        <tr data-category="noodles">
+                            <td><strong>Veg Singapuri Fried Rice</strong><br>Spicy red-chilli tossed rice with sweet corn</td>
+                            <td><span class="badge badge-veg">Veg</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Singapuri Fried Rice" data-size="Half Plate" data-price="60">+ ₹60</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Singapuri Fried Rice" data-size="Full Plate" data-price="110">+ ₹110</button></td>
+                        </tr>
+                        <tr data-category="starters">
+                            <td><strong>Veg Manchurian (Dry / Gravy)</strong><br>Crisp vegetable dumplings in ginger-soy sauce</td>
+                            <td><span class="badge badge-veg">Veg</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Manchurian" data-size="Half Plate" data-price="75">+ ₹75</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Veg Manchurian" data-size="Full Plate" data-price="140">+ ₹140</button></td>
+                        </tr>
+                        <tr data-category="starters">
+                            <td><strong>Chilli Paneer (Dry / Gravy)</strong><br>Soft paneer cubes with diced capsicum &amp; green chilli</td>
+                            <td><span class="badge badge-veg">Veg</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chilli Paneer" data-size="Half Plate" data-price="100">+ ₹100</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chilli Paneer" data-size="Full Plate" data-price="180">+ ₹180</button></td>
+                        </tr>
+                        <tr data-category="starters">
+                            <td><strong>Chilli Chicken Boneless</strong><br>Crispy chicken pieces tossed in spicy Schezwan glaze</td>
+                            <td><span class="badge badge-nonveg">Chicken</span></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chilli Chicken Boneless" data-size="Half (6 pcs)" data-price="110">+ ₹110</button></td>
+                            <td><button type="button" class="add-plate-btn" data-name="Chilli Chicken Boneless" data-size="Full (12 pcs)" data-price="190">+ ₹190</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- About & Reviews -->
+        <section id="about" class="section-linen">
+            <div class="centralbox two-col-grid">
+                <div class="card">
+                    <span class="eyebrow">Karol Bagh Tradition</span>
+                    <h2>Fresh Wok Cooking Every Day</h2>
+                    <p>
+                        Every plate at Tika Ram Chinese Corner is tossed fresh to order over high flame—generous portions, fiery red garlic chutney, and pocket-friendly prices for students and families.
+                    </p>
+                    <p><strong>Owner Note:</strong> [TO REPLACE WITH OWNER QUOTE]</p>
+                </div>
+
+                <div class="card">
+                    <span class="eyebrow">Regular Feedback</span>
+                    <h2>What Our Customers Say</h2>
+                    <p>"Pricing is still very reasonable and the Egg Chicken Chowmein and Momos have stayed great for years."</p>
+                    <p><strong>— Local Regular, Karol Bagh</strong></p>
+                    <p>"Quick service near Joshi Road / Netaji Subhash Market whenever you want piping hot noodles."</p>
+                    <p><strong>— Aakash K., Delhi</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visit & Timings -->
+        <section id="visit" class="section-cream">
+            <div class="centralbox two-col-grid">
+                <div class="card">
+                    <span class="eyebrow">Find Us</span>
+                    <h2>Location &amp; Opening Hours</h2>
+                    <p><strong>Address:</strong> Street No. 5, Joshi Road / Netaji Subhash Market Area, Karol Bagh, New Delhi - 110005 [TO VERIFY EXACT SHOP NO.]</p>
+                    <p><strong>Nearest Metro:</strong> Karol Bagh Metro Station (Blue Line)</p>
+                    <p><strong>Timings:</strong> Monday – Sunday, 12:00 PM – 10:30 PM</p>
+                    <p><strong>WhatsApp Order Desk:</strong> +91 81308 52383</p>
+                    <div class="btn-group">
+                        <a href="https://maps.google.com/?q=Karol+Bagh+New+Delhi" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+                        <button type="button" id="visit-review-btn" class="btn btn-outline">Review Order Slip</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="eyebrow">Direct WhatsApp Ordering</span>
+                    <h2>Skip the Evening Queue</h2>
+                    <p>
+                        Pick your Half or Full plates from our menu, open <strong>Your Tika Ram Order Slip</strong>, adjust plate quantities, and send your formatted order directly to our counter on WhatsApp.
+                    </p>
+                    <div class="btn-group">
+                        <a href="https://wa.me/918130852383" target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA Banner -->
+        <section class="cta-banner">
+            <div class="centralbox">
+                <h2>Ready to Order Hot Momos or Chowmein?</h2>
+                <p>Build your plate above or send your order directly to +91 81308 52383 on WhatsApp.</p>
+                <div class="btn-group center-buttons">
+                    <a href="#menu" class="btn btn-outline">Browse Menu</a>
+                    <button type="button" id="banner-open-slip-btn" class="btn btn-whatsapp">Open Order Slip</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky Bottom Order Bar -->
+    <div id="sticky-order-bar" class="sticky-order-bar hidden">
+        <div class="centralbox sticky-bar-inner">
+            <div>
+                <strong id="sticky-bar-summary">0 items selected • ₹0</strong>
+                <span class="sticky-subtext">Open your order slip to adjust quantities &amp; send on WhatsApp</span>
+            </div>
+            <div class="btn-group no-top-margin">
+                <button type="button" id="sticky-clear-btn" class="btn btn-outline btn-sm">Clear</button>
+                <button type="button" id="sticky-review-btn" class="btn btn-primary btn-sm">Review &amp; Send Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Classy Slide-Out / Centered Order Slip Modal -->
+    <div id="order-modal-backdrop" class="modal-backdrop hidden">
+        <div class="order-modal">
+            <div class="modal-header">
+                <h3>Your Tika Ram Order Slip</h3>
+                <button type="button" id="close-modal-btn" class="close-modal-btn">X</button>
+            </div>
+
+            <div id="modal-cart-items"></div>
+
+            <div class="modal-total-row">
+                <span>Total Payable:</span>
+                <span id="modal-total-amount" class="modal-total-price">₹0</span>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-name">Your Name &amp; Pickup / Karol Bagh Address</label>
+                <input type="text" id="customer-name" placeholder="e.g., Rohan — Pickup in 15 mins">
+            </div>
+
+            <div class="form-group top-gap">
+                <label for="spice-note">Spice Note (Optional)</label>
+                <input type="text" id="spice-note" placeholder="e.g., Extra red garlic chutney, medium spicy">
+            </div>
+
+            <p id="modal-status-msg" class="form-status"></p>
+
+            <div class="btn-group">
+                <button type="button" id="send-whatsapp-btn" class="btn btn-whatsapp">Send Order on WhatsApp</button>
+                <button type="button" id="clear-modal-btn" class="btn btn-outline">Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="centralbox footer-grid">
+            <div>
+                <h3>Tika Ram Chinese Corner</h3>
+                <p>Karol Bagh, New Delhi - 110005</p>
+                <p>WhatsApp Orders: +91 81308 52383</p>
+            </div>
+            <div>
+                <h3>Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#bestsellers">Bestsellers</a></li>
+                    <li><a href="#menu">Full Menu</a></li>
+                    <li><a href="#visit">Timings &amp; Location</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Direct Links</h3>
+                <ul class="footer-links">
+                    <li><a href="https://wa.me/918130852383" target="_blank">Order on WhatsApp</a></li>
+                    <li><a href="https://maps.google.com/?q=Karol+Bagh+New+Delhi" target="_blank">Google Maps</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
